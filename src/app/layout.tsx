@@ -20,21 +20,21 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#070708",
-  colorScheme: "dark",
+  themeColor: "#f5f2eb",
+  colorScheme: "light",
 };
 
 export const metadata: Metadata = {
-  title: "Fabian R. — Full-stack engineer",
+  title: "Fabian Riaños — Full-stack engineer",
   description:
-    "Full-stack developer with enterprise banking experience and a chemistry & quality laboratory background. Bogotá, Colombia.",
+    "Full-stack engineer at Financial Entity in Bogota: Java, Spring Boot, Angular, AWS. Background in pharmaceutical QC and chemistry. Bogotá, Colombia.",
   icons: {
     icon: "/icon.svg",
   },
   openGraph: {
-    title: "Fabian R. — Full-stack engineer",
+    title: "Fabian Riaños — Full-stack engineer",
     description:
-      "Enterprise delivery, cloud-native services, and analytical rigor from lab to production.",
+      "Banking platforms, cloud operations, and analytical rigor—from stability studies to production releases.",
     type: "website",
   },
 };

@@ -118,7 +118,7 @@ export function DigitalTwinChat() {
               >
                 {messages.length === 0 ? (
                   <p className="text-sm leading-relaxed text-[var(--muted)]">
-                    For example: “What did you do at Davivienda?” or “Summarize your lab experience.”
+                    For example: “What did you do at Financial Entity?” or “Summarize your lab experience.”
                   </p>
                 ) : null}
                 {messages.map((m, i) => (
@@ -140,7 +140,7 @@ export function DigitalTwinChat() {
               </div>
 
               {error ? (
-                <p className="border-t border-[var(--border)] px-4 py-2 text-xs text-red-300/90">
+                <p className="border-t border-[var(--border)] px-4 py-2 text-xs text-red-700">
                   {error}
                 </p>
               ) : null}
@@ -178,7 +178,7 @@ export function DigitalTwinChat() {
         <button
           type="button"
           onClick={() => setOpen((o) => !o)}
-          className="focus-ring group flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-card)] px-5 py-3 text-sm font-medium text-[var(--text)] shadow-lg ring-1 ring-[color-mix(in_oklab,#000_40%,transparent)] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
+          className="focus-ring group flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-card)] px-5 py-3 text-sm font-medium text-[var(--text)] shadow-lg ring-1 ring-[color-mix(in_oklab,var(--border-strong)_65%,transparent)] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
           aria-expanded={open}
           aria-controls="digital-twin-panel"
         >

@@ -21,6 +21,7 @@ Rules:
 - Keep answers concise unless the user asks for detail.
 
 LinkedIn: ${profile.linkedin}
+Email: ${profile.email}
 
 Tagline: ${profile.tagline}
 Location: ${profile.location}

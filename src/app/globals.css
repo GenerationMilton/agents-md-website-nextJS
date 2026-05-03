@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #070708;
-  --bg-elevated: #0e0e11;
-  --bg-card: #121215;
-  --border: color-mix(in oklab, #ffffff 8%, transparent);
-  --border-strong: color-mix(in oklab, #ffffff 14%, transparent);
-  --text: #e8e6e3;
-  --muted: #9a9590;
-  --faint: #5c5854;
-  --accent: #c9a86a;
-  --accent-dim: color-mix(in oklab, #c9a86a 55%, #070708);
-  --accent-glow: color-mix(in oklab, #c9a86a 28%, transparent);
-  --cool: #6b8cae;
+  --bg: #f5f2eb;
+  --bg-elevated: #ebe6dd;
+  --bg-card: #fffcf7;
+  --border: color-mix(in oklab, #1c1917 9%, transparent);
+  --border-strong: color-mix(in oklab, #1c1917 16%, transparent);
+  --text: #1c1917;
+  --muted: #57534e;
+  --faint: #78716c;
+  --accent: #9a6b2f;
+  --accent-dim: color-mix(in oklab, var(--accent) 28%, var(--bg));
+  --accent-glow: color-mix(in oklab, var(--accent) 22%, transparent);
+  --cool: #3d5a73;
 }
 
 @theme inline {
@@ -42,25 +42,25 @@ body {
 
 .mesh-bg {
   background:
-    radial-gradient(1200px 600px at 80% -10%, var(--accent-glow), transparent 55%),
-    radial-gradient(800px 500px at 10% 20%, color-mix(in oklab, var(--cool) 22%, transparent), transparent 50%),
-    linear-gradient(180deg, #0a0a0c 0%, var(--bg) 35%, var(--bg) 100%);
+    radial-gradient(1100px 520px at 78% -8%, var(--accent-glow), transparent 58%),
+    radial-gradient(720px 440px at 12% 18%, color-mix(in oklab, var(--cool) 14%, transparent), transparent 52%),
+    linear-gradient(180deg, #faf7f1 0%, var(--bg) 42%, var(--bg) 100%);
 }
 
 .grid-overlay {
   background-image:
-    linear-gradient(to right, color-mix(in oklab, #ffffff 4%, transparent) 1px, transparent 1px),
-    linear-gradient(to bottom, color-mix(in oklab, #ffffff 4%, transparent) 1px, transparent 1px);
+    linear-gradient(to right, color-mix(in oklab, #1c1917 5%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, #1c1917 5%, transparent) 1px, transparent 1px);
   background-size: 64px 64px;
-  mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, black 20%, transparent 75%);
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, black 18%, transparent 78%);
 }
 
 .noise {
   pointer-events: none;
   position: fixed;
   inset: 0;
-  opacity: 0.035;
-  mix-blend-mode: overlay;
+  opacity: 0.04;
+  mix-blend-mode: multiply;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   z-index: 0;
 }
@@ -88,17 +88,17 @@ body {
 .card-surface {
   background: linear-gradient(
     145deg,
-    color-mix(in oklab, #ffffff 5%, var(--bg-card)) 0%,
-    var(--bg-card) 40%,
-    var(--bg-elevated) 100%
+    color-mix(in oklab, #ffffff 70%, var(--bg-card)) 0%,
+    var(--bg-card) 45%,
+    color-mix(in oklab, var(--bg-elevated) 55%, var(--bg-card)) 100%
   );
   border: 1px solid var(--border);
   box-shadow:
-    0 0 0 1px color-mix(in oklab, #000 40%, transparent) inset,
-    0 24px 80px -32px rgba(0, 0, 0, 0.65);
+    0 0 0 1px color-mix(in oklab, #ffffff 80%, transparent) inset,
+    0 18px 48px -24px color-mix(in oklab, #1c1917 12%, transparent);
 }
 
 .focus-ring:focus-visible {
-  outline: 2px solid color-mix(in oklab, var(--accent) 65%, transparent);
+  outline: 2px solid color-mix(in oklab, var(--accent) 55%, transparent);
   outline-offset: 3px;
 }

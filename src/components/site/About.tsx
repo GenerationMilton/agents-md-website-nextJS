@@ -43,7 +43,7 @@ export function About() {
               </li>
               <li className="flex gap-3">
                 <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent)]" />
-                Bridge stakeholders: business rules in SQL, services in Java, experiences in React/Angular.
+                Bridge stakeholders: services in Java and Spring, front ends in Angular, with clear contracts and observability.
               </li>
               <li className="flex gap-3">
                 <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--muted)]" />
