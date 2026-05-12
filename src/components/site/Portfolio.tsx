@@ -22,52 +22,68 @@ export function Portfolio() {
             id="portfolio-heading"
             className="mt-4 font-[family-name:var(--font-display)] text-3xl tracking-tight text-[var(--text)] sm:text-4xl"
           >
-            Selected work, coming soon.
+            Highlights from banking, cloud, and analytical science.
           </h2>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[var(--muted)]">
-            {profile.portfolio.note} This space will host case studies, repositories, and interactive
-            demos as they are released.
+            {profile.portfolio.note}
           </p>
         </motion.div>
 
+        <div className="mt-12 grid gap-6 lg:grid-cols-3">
+          {profile.portfolioHighlights.map((item, index) => (
+            <motion.article
+              key={item.id}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-40px" }}
+              transition={{ duration: 0.5, delay: index * 0.06 }}
+              className="card-surface flex flex-col rounded-2xl p-8"
+            >
+              <p className="section-label text-[var(--faint)]">{item.eyebrow}</p>
+              <h3 className="mt-3 font-[family-name:var(--font-display)] text-xl text-[var(--text)]">
+                {item.title}
+              </h3>
+              <p className="mt-4 flex-1 text-sm leading-relaxed text-[var(--muted)]">{item.body}</p>
+              <ul className="mt-6 flex flex-wrap gap-2">
+                {item.tags.map((tag) => (
+                  <li
+                    key={tag}
+                    className="rounded-full border border-[var(--border)] bg-[color-mix(in_oklab,var(--bg-elevated)_55%,transparent)] px-3 py-1 text-xs font-medium text-[var(--muted)]"
+                  >
+                    {tag}
+                  </li>
+                ))}
+              </ul>
+            </motion.article>
+          ))}
+        </div>
+
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-40px" }}
-          transition={{ duration: 0.55, delay: 0.08 }}
-          className="card-surface mt-12 overflow-hidden rounded-2xl"
+          transition={{ duration: 0.5, delay: 0.1 }}
+          className="card-surface mt-10 rounded-2xl p-8 sm:p-10"
         >
-          <div className="grid gap-0 lg:grid-cols-[1.2fr_1fr]">
-            <div className="relative min-h-[220px] bg-[color-mix(in_oklab,var(--accent)_12%,var(--bg-elevated))] p-10 sm:p-12">
-              <div className="absolute inset-0 grid-overlay opacity-30" aria-hidden />
-              <p className="relative section-label text-[var(--muted)]">Reserved</p>
-              <p className="relative mt-6 font-[family-name:var(--font-display)] text-2xl text-[var(--text)] sm:text-3xl">
-                Your next flagship project.
-              </p>
-              <p className="relative mt-4 max-w-md text-sm leading-relaxed text-[var(--muted)]">
-                Placeholder panel for screenshots, architecture diagrams, and outcomes. Designed to
-                plug in real content without restructuring the page.
-              </p>
-            </div>
-            <div className="flex flex-col justify-center border-t border-[var(--border)] p-10 sm:border-l sm:border-t-0 sm:p-12">
-              <p className="text-sm text-[var(--muted)]">
-                When you are ready, add a live URL or a dedicated portfolio route—this section already
-                anchors navigation and social sharing.
-              </p>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <span className="inline-flex items-center justify-center rounded-full border border-dashed border-[var(--border-strong)] px-6 py-3 text-sm text-[var(--faint)]">
-                  Link pending
-                </span>
-                <a
-                  href={profile.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="focus-ring inline-flex items-center justify-center rounded-full bg-[var(--bg-card)] px-6 py-3 text-sm font-medium text-[var(--text)] ring-1 ring-[var(--border-strong)] transition hover:ring-[var(--accent)]"
-                >
-                  Stay updated on LinkedIn
-                </a>
-              </div>
-            </div>
+          <p className="text-sm leading-relaxed text-[var(--muted)]">
+            Prefer a live thread? Reach out on LinkedIn or email—links below in the footer work on every
+            device.
+          </p>
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a
+              href={profile.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="focus-ring inline-flex items-center justify-center rounded-full bg-[var(--accent)] px-6 py-3 text-sm font-medium text-[#1a1510] transition hover:brightness-105"
+            >
+              LinkedIn
+            </a>
+            <a
+              href={`mailto:${profile.email}`}
+              className="focus-ring inline-flex items-center justify-center rounded-full border border-[var(--border-strong)] bg-[var(--bg-card)] px-6 py-3 text-sm font-medium text-[var(--text)] transition hover:border-[var(--accent)]"
+            >
+              Email
+            </a>
           </div>
         </motion.div>
       </div>

@@ -6,6 +6,7 @@ import { profile } from "@/data/profile";
 
 const links = [
   { href: "#about", label: "About" },
+  { href: "#skills", label: "Skills" },
   { href: "#career", label: "Career" },
   { href: "#portfolio", label: "Portfolio" },
 ];

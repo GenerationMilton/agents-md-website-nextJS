@@ -20,6 +20,12 @@ export function SiteFooter() {
           >
             LinkedIn
           </a>
+          <a
+            href={`mailto:${profile.email}`}
+            className="focus-ring text-[var(--muted)] transition hover:text-[var(--accent)]"
+          >
+            Email
+          </a>
           <a href="#top" className="focus-ring text-[var(--muted)] transition hover:text-[var(--text)]">
             Back to top
           </a>

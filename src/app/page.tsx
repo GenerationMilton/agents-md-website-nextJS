@@ -5,6 +5,7 @@ import { Portfolio } from "@/components/site/Portfolio";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { SiteNav } from "@/components/site/SiteNav";
 import { Skills } from "@/components/site/Skills";
+import { DigitalTwinChat } from "@/components/site/DigitalTwinChat";
 
 export default function Home() {
   return (
@@ -26,6 +27,7 @@ export default function Home() {
           <Portfolio />
         </main>
         <SiteFooter />
+        <DigitalTwinChat />
       </div>
     </div>
   );
